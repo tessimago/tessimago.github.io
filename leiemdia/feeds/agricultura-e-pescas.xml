@@ -6,9 +6,36 @@
   <link>https://tessimago.github.io/leiemdia/setores/agricultura-e-pescas/</link>
   <description>Apoios IFAP/PEPAC, regadio, vinha, pescas e aquicultura.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/agricultura-e-pescas.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Portaria n.º 560/2026/1 — Portaria de extensão do contrato coletivo entre a Associação dos Agricultores do Baixo…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-560-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-560-2026-1/</guid>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As regras do contrato coletivo agora aplicam-se a empresas do setor agrícola e florestal no distrito de Beja que não estejam filiadas na associação patronal, desde que os seus trabalhadores sejam sindicalizados. Esta extensão visa uniformizar as condições de trabalho e pode implicar um aumento salarial para quem ganha abaixo do previsto no contrato.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/560-2026-1201533107</description>
+    <category>Agricultura e Pescas</category>
+    <category>Contrato Coletivo de Trabalho</category>
+    <category>Extensão de CCT</category>
+    <category>Salários</category>
+  </item>
+  <item>
+    <title>Portaria n.º 561/2026/1 — Portaria de extensão das alterações do contrato coletivo entre a GROQUIFAR ― Associação…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-561-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-561-2026-1/</guid>
+    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As novas regras do contrato coletivo passam a aplicar-se obrigatoriamente a todas as empresas de comércio por grosso de produtos químicos para a indústria e agricultura, mesmo que não pertençam à associação patronal. Esta extensão visa uniformizar os salários e as condições de trabalho em todo o território continental.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/561-2026-1201533108</description>
+    <category>Comércio e Serviços</category>
+    <category>Agricultura e Pescas</category>
+    <category>Contrato Coletivo de Trabalho</category>
+    <category>Salários</category>
+    <category>Produtos Químicos</category>
+  </item>
   <item>
     <title>Portaria n.º 541/2026/1 — Portaria de extensão do acordo coletivo entre a Cooperativa Agro-Pecuária da Beira…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-541-2026-1/</link>
@@ -448,33 +475,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/499-2026-11945
     <category>DOP</category>
     <category>IGP</category>
     <category>Douro</category>
-  </item>
-  <item>
-    <title>Resolução do Conselho de Ministros n.º 217/2026 — Aprova o Programa Nacional de Controlo de Poluição Atmosférica.</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-217-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-217-2026/</guid>
-    <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Este programa estabelece novas medidas para reduzir a poluição do ar, afetando diretamente setores que utilizam combustíveis, máquinas e produtos químicos. As empresas deverão estar atentas a futuras atualizações de normas sobre emissões de poluentes como óxidos de azoto e partículas finas.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/217-2026-1193730357</description>
-    <category>Energia e Ambiente</category>
-    <category>Agricultura e Pescas</category>
-    <category>Poluição Atmosférica</category>
-    <category>Emissões</category>
-    <category>Ambiente</category>
-  </item>
-  <item>
-    <title>Resolução do Conselho de Ministros n.º 219/2026 — Atribui apoios financeiros ao setor agrícola para mitigação dos efeitos do aumento dos…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-219-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-219-2026/</guid>
-    <pubDate>Tue, 10 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Os agricultores podem beneficiar de novos apoios financeiros para compensar o aumento dos custos com adubos e energia. O processo será simplificado através de uma candidatura única que reúne diferentes fontes de financiamento europeu e nacional.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/219-2026-1193730359</description>
-    <category>Agricultura e Pescas</category>
-    <category>apoios agrícolas</category>
-    <category>fertilizantes</category>
-    <category>custos de produção</category>
   </item>
 </channel>
 </rss>
