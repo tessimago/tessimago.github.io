@@ -6,9 +6,22 @@
   <link>https://tessimago.github.io/leiemdia/setores/agricultura-e-pescas/</link>
   <description>Apoios IFAP/PEPAC, regadio, vinha, pescas e aquicultura.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/agricultura-e-pescas.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Aviso n.º 49/2026/M/2 — Região Autónoma da Madeira - Secretaria Regional de Agricultura e Pescas Decisão nacional…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-49-2026-m-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-49-2026-m-2/</guid>
+    <pubDate>Thu, 03 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Banana da Madeira passa a ter proteção oficial como Indicação Geográfica Protegida (IGP). Isto garante maior valor comercial e controlo de qualidade para os produtores da região.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/234000000/0032200322.pdf</description>
+    <category>Agricultura e Pescas</category>
+    <category>Indicação Geográfica Protegida</category>
+    <category>Banana da Madeira</category>
+    <category>IGP</category>
+  </item>
   <item>
     <title>Portaria n.º 560/2026/1 — Portaria de extensão do contrato coletivo entre a Associação dos Agricultores do Baixo…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-560-2026-1/</link>
@@ -461,20 +474,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-le
     <category>Açores</category>
     <category>Agricultura</category>
     <category>Pescas</category>
-  </item>
-  <item>
-    <title>Portaria n.º 499/2026/1 — Estabelece a representação cartográfica e a descrição da Região Demarcada do Douro…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-499-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-499-2026-1/</guid>
-    <pubDate>Thu, 12 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Esta norma define os limites geográficos exatos da Região Demarcada do Douro e detalha a área de atuação do entreposto em Vila Nova de Gaia. Para as empresas vitivinícolas, isto clarifica o território onde podem utilizar as denominações de origem protegidas e as indicações geográficas.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/499-2026-1194527663</description>
-    <category>Agricultura e Pescas</category>
-    <category>Vinhos</category>
-    <category>DOP</category>
-    <category>IGP</category>
-    <category>Douro</category>
   </item>
 </channel>
 </rss>
