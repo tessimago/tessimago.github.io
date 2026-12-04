@@ -6,9 +6,22 @@
   <link>https://tessimago.github.io/leiemdia/setores/construcao-e-imobiliario/</link>
   <description>Alvarás IMPIC, licenciamento urbanístico, arrendamento, mediação.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/construcao-e-imobiliario.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Aviso n.º 30013/2026/2 — Município do Porto Início do procedimento de alteração do Regulamento Perequativo de…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30013-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30013-2026-2/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Câmara Municipal do Porto vai alterar as regras que definem os custos e encargos associados a obras e construções no concelho. Esta mudança poderá afetar o planeamento de novos projetos imobiliários e o orçamento para licenciamentos urbanísticos.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/235000000/0032300323.pdf</description>
+    <category>Construção e Imobiliário</category>
+    <category>Urbanismo</category>
+    <category>Porto</category>
+    <category>Licenciamento</category>
+  </item>
   <item>
     <title>Despacho n.º 14717/2026 — Universidade de Aveiro Reprogramação dos encargos plurianuais de extensão de encargos…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/despacho-14717-2026/</link>
@@ -1253,48 +1266,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/222000000/0040400
     <category>Reabilitação Urbana</category>
     <category>Urbanismo</category>
     <category>Mafra</category>
-  </item>
-  <item>
-    <title>Portaria n.º 500/2026/1 — Regula o registo predial do ónus de sujeição a autorização para a transmissão de imóveis…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-500-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-500-2026-1/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Os investidores em contratos de arrendamento para longo prazo passam a ter um ónus registado automaticamente na conservatória, que impede a venda individual de imóveis sem autorização do Governo. Este registo é gratuito e é feito pelo IHRU, permitindo também retirar do regime os imóveis que não sejam destinados a habitação.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/500-2026-1194943528</description>
-    <category>Construção e Imobiliário</category>
-    <category>Justiça e Registos</category>
-    <category>Arrendamento</category>
-    <category>Registo Predial</category>
-    <category>Investimento Imobiliário</category>
-    <category>Habitação</category>
-  </item>
-  <item>
-    <title>Aviso n.º 28401/2026/2 — Presidência do Conselho de Ministros - Instituto dos Mercados Públicos, do Imobiliário e…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-28401-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-28401-2026-2/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Este aviso define os novos valores para a revisão de preços em contratos públicos. Serve para ajustar o custo de materiais e equipamentos de apoio com base nos índices de agosto de 2026.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/221000000/0002600028.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Revisão de Preços</category>
-    <category>Contratação Pública</category>
-    <category>Custos de Materiais</category>
-  </item>
-  <item>
-    <title>Declaração n.º 64/2026/2 — Município de Loures Declaração de utilidade pública urgente da expropriação e autorização…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/declaracao-64-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/declaracao-64-2026-2/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Câmara Municipal de Loures iniciou o processo para expropriar terrenos e ocupar parcelas de forma temporária para as obras do novo ramo de saída da A1 e ligação entre a EM504 e a EN10. Proprietários de terrenos nestas zonas afetadas poderão perder a posse ou ter o uso das suas propriedades limitado durante a execução das infraestruturas.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/221000000/0025900260.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Transportes e Logística</category>
-    <category>Expropriações</category>
-    <category>Obras Públicas</category>
-    <category>Infraestruturas Rodoviárias</category>
   </item>
 </channel>
 </rss>

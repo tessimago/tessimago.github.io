@@ -6,9 +6,37 @@
   <link>https://tessimago.github.io/leiemdia/setores/transportes-e-logistica/</link>
   <description>Transporte rodoviário, TVDE, mercadorias, IMT, portos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/transportes-e-logistica.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Resolução do Conselho de Ministros n.º 233/2026 — Autoriza o Exército a realizar a despesa com a aquisição de viaturas táticas médias 6×6.</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-233-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-233-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Governo autorizou uma verba superior a 6 milhões de euros para que o Exército adquira 14 novas viaturas táticas médias. Esta despesa, prevista para 2026, visa reforçar a capacidade logística e de transporte de materiais essenciais.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/233-2026-1202480780</description>
+    <category>Transportes e Logística</category>
+    <category>Contratação Pública</category>
+    <category>Defesa Nacional</category>
+    <category>Logística</category>
+  </item>
+  <item>
+    <title>Aviso n.º 30010/2026/2 — Município de Penafiel Consulta pública do projeto de alteração ao Regulamento Municipal…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30010-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30010-2026-2/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Câmara Municipal de Penafiel abriu um período de consulta pública para que os cidadãos e empresas possam opinar sobre as novas regras de trânsito, circulação e estacionamento no concelho. Estas alterações podem impactar a logística de entregas, o acesso a estabelecimentos comerciais e a gestão de parques de estacionamento na zona urbana.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/235000000/0032000320.pdf</description>
+    <category>Transportes e Logística</category>
+    <category>Comércio e Serviços</category>
+    <category>Restauração e Alimentar</category>
+    <category>Trânsito Municipal</category>
+    <category>Estacionamento</category>
+    <category>Consulta Pública</category>
+  </item>
   <item>
     <title>Portaria n.º 546/2026/1 — Portaria de extensão das alterações do contrato coletivo entre a Associação Nacional de…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-546-2026-1/</link>
@@ -226,36 +254,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/224000000/0042500
     <category>Zona Industrial</category>
     <category>Lotes</category>
     <category>Regulamento Municipal</category>
-  </item>
-  <item>
-    <title>Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 38/2026/A — Pronúncia por iniciativa própria da Assembleia Legislativa da Região Autónoma dos Açores…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-legislativa-da-regiao-autonoma-dos-acores-38-2026-a/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-legislativa-da-regiao-autonoma-dos-acores-38-2026-a/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Assembleia dos Açores defende a manutenção de financiamentos europeus para proteger as empresas da região contra o aumento de custos. O objetivo é garantir que os apoios à agricultura, pescas e transportes não diminuam e que as taxas de cofinanciamento se mantenham elevadas.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-acores/38-2026-1194943530</description>
-    <category>Agricultura e Pescas</category>
-    <category>Transportes e Logística</category>
-    <category>Energia e Ambiente</category>
-    <category>Fundos Europeus</category>
-    <category>Açores</category>
-    <category>Agricultura</category>
-    <category>Pescas</category>
-  </item>
-  <item>
-    <title>Declaração n.º 64/2026/2 — Município de Loures Declaração de utilidade pública urgente da expropriação e autorização…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/declaracao-64-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/declaracao-64-2026-2/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Câmara Municipal de Loures iniciou o processo para expropriar terrenos e ocupar parcelas de forma temporária para as obras do novo ramo de saída da A1 e ligação entre a EM504 e a EN10. Proprietários de terrenos nestas zonas afetadas poderão perder a posse ou ter o uso das suas propriedades limitado durante a execução das infraestruturas.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/221000000/0025900260.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Transportes e Logística</category>
-    <category>Expropriações</category>
-    <category>Obras Públicas</category>
-    <category>Infraestruturas Rodoviárias</category>
   </item>
 </channel>
 </rss>

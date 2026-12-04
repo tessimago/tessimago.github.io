@@ -6,9 +6,39 @@
   <link>https://tessimago.github.io/leiemdia/setores/comercio-e-servicos/</link>
   <description>Retalho, consumo, práticas comerciais, horários, saldos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/comercio-e-servicos.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Regulamento n.º 1638/2026 — Município da Covilhã Regulamento de Horários de Funcionamento dos Estabelecimentos de…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/regulamento-1638-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/regulamento-1638-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este regulamento define as novas regras para os horários de funcionamento dos estabelecimentos comerciais e de serviços na Covilhã. Os proprietários devem ajustar a abertura e o fecho dos seus negócios às normas municipais em vigor.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/235000000/0022500236.pdf</description>
+    <category>Comércio e Serviços</category>
+    <category>Restauração e Alimentar</category>
+    <category>Alojamento Local e Turismo</category>
+    <category>Horários de Funcionamento</category>
+    <category>Regulamento Municipal</category>
+    <category>Comércio Local</category>
+  </item>
+  <item>
+    <title>Aviso n.º 30010/2026/2 — Município de Penafiel Consulta pública do projeto de alteração ao Regulamento Municipal…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30010-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30010-2026-2/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Câmara Municipal de Penafiel abriu um período de consulta pública para que os cidadãos e empresas possam opinar sobre as novas regras de trânsito, circulação e estacionamento no concelho. Estas alterações podem impactar a logística de entregas, o acesso a estabelecimentos comerciais e a gestão de parques de estacionamento na zona urbana.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/235000000/0032000320.pdf</description>
+    <category>Transportes e Logística</category>
+    <category>Comércio e Serviços</category>
+    <category>Restauração e Alimentar</category>
+    <category>Trânsito Municipal</category>
+    <category>Estacionamento</category>
+    <category>Consulta Pública</category>
+  </item>
   <item>
     <title>Aviso n.º 29934/2026/2 — Município de Penedono Projeto do Regulamento Municipal de Incentivo à Criação de Emprego…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/aviso-29934-2026-2/</link>
@@ -349,20 +379,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/223000000/0030000
     <category>Sustentabilidade</category>
     <category>Eventos</category>
     <category>Consulta Pública</category>
-  </item>
-  <item>
-    <title>Aviso (extrato) n.º 28464/2026/2 — Município de Ourém Discussão pública relativa à elaboração do Regulamento Municipal de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-28464-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-extrato-28464-2026-2/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Município do Ourém abriu um período de consulta para que todos os interessados possam opinar sobre as novas regras de funcionamento da incubadora StartUp Ourém. Este processo permite que potenciais utilizadores e a comunidade local influenciem como o espaço será gerido e utilizado.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/221000000/0026700267.pdf</description>
-    <category>Tecnologia e Dados</category>
-    <category>Comércio e Serviços</category>
-    <category>Incubadora de Empresas</category>
-    <category>Discussão Pública</category>
-    <category>Desenvolvimento Local</category>
   </item>
 </channel>
 </rss>

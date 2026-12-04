@@ -6,9 +6,24 @@
   <link>https://tessimago.github.io/leiemdia/setores/tecnologia-e-dados/</link>
   <description>Digital, RGPD/dados pessoais, cibersegurança, telecomunicações, IA.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Thu, 26 Nov 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/tecnologia-e-dados.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Resolução do Conselho de Ministros n.º 234/2026 — Reconhece a importância estratégica da candidatura portuguesa ao concurso…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-234-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-234-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Estado português está a preparar a instalação de uma gigafábrica de inteligência artificial no país, garantindo que haverá reserva de energia elétrica para este projeto. Esta medida visa assegurar infraestruturas de computação avançada e soberania digital, com o apoio de financiamento europeu.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/234-2026-1202480781</description>
+    <category>Tecnologia e Dados</category>
+    <category>Energia e Ambiente</category>
+    <category>Inteligência Artificial</category>
+    <category>Energia Elétrica</category>
+    <category>Soberania Digital</category>
+    <category>Infraestruturas</category>
+  </item>
   <item>
     <title>Decreto-Lei n.º 219/2026 — Cria o Programa Arquivos Digitais dos Órgãos de Comunicação Social, gerido pela…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-219-2026/</link>
@@ -120,20 +135,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-mini
     <category>Rede Elétrica</category>
     <category>Investimento Público</category>
     <category>Energia</category>
-  </item>
-  <item>
-    <title>Aviso (extrato) n.º 28464/2026/2 — Município de Ourém Discussão pública relativa à elaboração do Regulamento Municipal de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-28464-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-extrato-28464-2026-2/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Município do Ourém abriu um período de consulta para que todos os interessados possam opinar sobre as novas regras de funcionamento da incubadora StartUp Ourém. Este processo permite que potenciais utilizadores e a comunidade local influenciem como o espaço será gerido e utilizado.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/221000000/0026700267.pdf</description>
-    <category>Tecnologia e Dados</category>
-    <category>Comércio e Serviços</category>
-    <category>Incubadora de Empresas</category>
-    <category>Discussão Pública</category>
-    <category>Desenvolvimento Local</category>
   </item>
 </channel>
 </rss>

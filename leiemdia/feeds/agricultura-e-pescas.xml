@@ -6,9 +6,22 @@
   <link>https://tessimago.github.io/leiemdia/setores/agricultura-e-pescas/</link>
   <description>Apoios IFAP/PEPAC, regadio, vinha, pescas e aquicultura.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Thu, 03 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/agricultura-e-pescas.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Despacho n.º 14793-A/2026 — Finanças e Agricultura e Mar - Gabinete do Ministro de Estado e das Finanças e Gabinete…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/despacho-14793-a-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-14793-a-2026/</guid>
+    <pubDate>Fri, 04 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este despacho organiza a distribuição de fundos de emergência da União Europeia para apoiar agricultores afetados pela crise no Médio Oriente. A medida aplica-se especificamente às regiões autónomas dos Açores e da Madeira, visando compensar perdas financeiras no setor.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/235000001/0000200003.pdf</description>
+    <category>Agricultura e Pescas</category>
+    <category>ajuda financeira</category>
+    <category>agricultura</category>
+    <category>União Europeia</category>
+  </item>
   <item>
     <title>Aviso n.º 49/2026/M/2 — Região Autónoma da Madeira - Secretaria Regional de Agricultura e Pescas Decisão nacional…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/aviso-49-2026-m-2/</link>
@@ -458,22 +471,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/225000000/0034000
     <category>Apoios Financeiros</category>
     <category>Pecuária</category>
     <category>Raça Maronesa</category>
-  </item>
-  <item>
-    <title>Resolução da Assembleia Legislativa da Região Autónoma dos Açores n.º 38/2026/A — Pronúncia por iniciativa própria da Assembleia Legislativa da Região Autónoma dos Açores…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-legislativa-da-regiao-autonoma-dos-acores-38-2026-a/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-legislativa-da-regiao-autonoma-dos-acores-38-2026-a/</guid>
-    <pubDate>Fri, 13 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Assembleia dos Açores defende a manutenção de financiamentos europeus para proteger as empresas da região contra o aumento de custos. O objetivo é garantir que os apoios à agricultura, pescas e transportes não diminuam e que as taxas de cofinanciamento se mantenham elevadas.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-legislativa-regiao-autonoma-acores/38-2026-1194943530</description>
-    <category>Agricultura e Pescas</category>
-    <category>Transportes e Logística</category>
-    <category>Energia e Ambiente</category>
-    <category>Fundos Europeus</category>
-    <category>Açores</category>
-    <category>Agricultura</category>
-    <category>Pescas</category>
   </item>
 </channel>
 </rss>
