@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/transportes-e-logistica/</link>
   <description>Transporte rodoviário, TVDE, mercadorias, IMT, portos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 09 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/transportes-e-logistica.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Portaria n.º 495/2026/2 — Presidência do Conselho de Ministros e Finanças - Gabinete do Secretário de Estado…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-495-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-495-2026-2/</guid>
+    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Infraestruturas de Portugal tem agora autorização para reorganizar os orçamentos destinados à conclusão da segunda fase da Linha do Douro, entre Caíde e Régua. Esta medida permite ajustar o pagamento de empreitadas e a compra de bens e serviços necessários para garantir o avanço das obras ferroviárias.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/237000000/0009400097.pdf</description>
+    <category>Construção e Imobiliário</category>
+    <category>Transportes e Logística</category>
+    <category>Infraestruturas de Portugal</category>
+    <category>Linha do Douro</category>
+    <category>Obras Públicas</category>
+  </item>
   <item>
     <title>Resolução da Assembleia da República n.º 294/2026 — Recomenda ao Governo a redução dos sobrecustos da insularidade no custo de vida nas…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-294-2026/</link>
@@ -269,33 +283,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/225000000/0021400
     <category>Transportes e Logística</category>
     <category>Transporte Escolar</category>
     <category>Consulta Pública</category>
-    <category>Regulamento Municipal</category>
-  </item>
-  <item>
-    <title>Aviso n.º 28746/2026/2 — Município de Miranda do Douro Abertura de concurso para atribuição de licença para…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-28746-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-28746-2026-2/</guid>
-    <pubDate>Wed, 18 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Câmara Municipal de Miranda do Douro abriu um concurso para atribuir novas licenças de táxi na freguesia de Duas Igrejas. Este processo inclui também a definição de regras para o estacionamento fixo destes veículos.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/224000000/0030900315.pdf</description>
-    <category>Transportes e Logística</category>
-    <category>Táxi</category>
-    <category>Concurso Público</category>
-    <category>Licenciamento</category>
-  </item>
-  <item>
-    <title>Edital n.º 1473/2026 — Município de Valpaços Revisão do Regulamento de Venda de Lotes na Zona Industrial de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/edital-1473-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/edital-1473-2026/</guid>
-    <pubDate>Wed, 18 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Câmara Municipal de Valpaços alterou as regras para a compra e venda de terrenos na Zona Industrial de Carrazedo de Montenegro. Esta revisão do regulamento define novos critérios para quem pretende instalar unidades produtivas ou logísticas nesta área.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/224000000/0042500430.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Transportes e Logística</category>
-    <category>Zona Industrial</category>
-    <category>Lotes</category>
     <category>Regulamento Municipal</category>
   </item>
 </channel>
