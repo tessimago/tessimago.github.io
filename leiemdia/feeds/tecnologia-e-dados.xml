@@ -6,9 +6,24 @@
   <link>https://tessimago.github.io/leiemdia/setores/tecnologia-e-dados/</link>
   <description>Digital, RGPD/dados pessoais, cibersegurança, telecomunicações, IA.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 04 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/tecnologia-e-dados.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Decreto-Lei n.º 226-A/2026 — Prevê o cofinanciamento europeu do Sistema de Apoio à Reposição das Capacidades…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-226-a-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-lei-226-a-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este diploma facilita o acesso a fundos europeus para empresas que precisam de recuperar capacidades produtivas, permitindo novas formas de financiamento através do Portugal 2030. Além disso, cria mecanismos para gerir dívidas de projetos do PRR que foram cancelados e reforça o apoio ao investimento em startups e empresas em crescimento.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810</description>
+    <category>Tecnologia e Dados</category>
+    <category>Financeiro e Seguros</category>
+    <category>Fundos Europeus</category>
+    <category>Portugal 2030</category>
+    <category>PRR</category>
+    <category>Financiamento Empresarial</category>
+  </item>
   <item>
     <title>Resolução do Conselho de Ministros n.º 234/2026 — Reconhece a importância estratégica da candidatura portuguesa ao concurso…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-234-2026/</link>
@@ -108,18 +123,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0006100
     <category>Educação</category>
     <category>Tecnologia</category>
     <category>Contratação Pública</category>
-  </item>
-  <item>
-    <title>Deliberação n.º 1297/2026 — Universidade do Minho Procede à publicação da extensão de encargos para fornecimento de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/deliberacao-1297-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/deliberacao-1297-2026/</guid>
-    <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Universidade do Minho anunciou a abertura de um processo para o fornecimento de equipamento informático. Esta medida representa uma oportunidade de negócio para fornecedores de hardware e tecnologia.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/225000000/0014100143.pdf</description>
-    <category>Tecnologia e Dados</category>
-    <category>Contratação Pública</category>
-    <category>Equipamento Informático</category>
   </item>
 </channel>
 </rss>

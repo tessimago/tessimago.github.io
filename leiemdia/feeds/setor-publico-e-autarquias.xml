@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/setor-publico-e-autarquias/</link>
   <description>Administração pública, municípios, contratação pública, função pública.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Wed, 02 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/setor-publico-e-autarquias.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Decreto-Lei n.º 225/2026 — Estabelece o regime jurídico aplicável aos terminais rodoviários de transporte público de…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-225-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-lei-225-2026/</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este novo regime organiza a gestão dos terminais rodoviários, impondo regras de neutralidade e acesso igualitário para todos os operadores de transporte. Introduz também modelos de utilização exclusiva para atrair investimento privado em novas infraestruturas e promove a digitalização dos sistemas de informação.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2026-1203684886</description>
+    <category>Transportes e Logística</category>
+    <category>Setor Público e Autarquias</category>
+    <category>Transportes Rodoviários</category>
+    <category>Infraestruturas</category>
+    <category>Regime Jurídico</category>
+  </item>
   <item>
     <title>Edital n.º 1535/2026 — Município de Castelo de Paiva Projeto de Regulamento Municipal de Apoio Financeiro às…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/edital-1535-2026/</link>
@@ -91,20 +105,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0005500
     <category>Transferência de Competências</category>
     <category>Licenciamento Municipal</category>
     <category>Zonas Turísticas</category>
-  </item>
-  <item>
-    <title>Aviso n.º 28870/2026/2 — Município da Lourinhã Declaração de utilidade pública, com caráter de urgência, relativa…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-28870-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-28870-2026-2/</guid>
-    <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Câmara Municipal da Lourinhã vai avançar com a expropriação de terrenos para obras urgentes de combate a cheias. Proprietários de parcelas afetadas poderão ver os seus bens expropriados para permitir a execução destas medidas corretivas.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/225000000/0029100305.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Setor Público e Autarquias</category>
-    <category>Expropriação</category>
-    <category>Obras Públicas</category>
-    <category>Cheias</category>
   </item>
 </channel>
 </rss>

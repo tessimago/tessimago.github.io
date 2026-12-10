@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/alojamento-local-e-turismo/</link>
   <description>AL, empreendimentos turísticos, animação turística, Turismo de Portugal.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 07 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/alojamento-local-e-turismo.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Aviso n.º 30347/2026/2 — Município da Maia Discussão pública da proposta da Carta Municipal de Habitação do…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30347-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30347-2026-2/</guid>
+    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
+    <description>A Câmara Municipal da Maia abriu um período de consulta para que os cidadãos e empresas possam opinar sobre a nova estratégia municipal de habitação. Este processo permite influenciar as futuras políticas de alojamento e urbanismo no concelho.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/238000000/0020500205.pdf</description>
+    <category>Construção e Imobiliário</category>
+    <category>Alojamento Local e Turismo</category>
+    <category>Habitação</category>
+    <category>Discussão Pública</category>
+    <category>Urbanismo</category>
+  </item>
   <item>
     <title>Aviso n.º 30082/2026/2 — Município de Arganil Consulta pública do projeto do Regulamento Urbanístico do Município…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/aviso-30082-2026-2/</link>
@@ -177,21 +191,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/226000000/0039800
     <category>Taxa Turística</category>
     <category>Consulta Pública</category>
     <category>Horta</category>
-  </item>
-  <item>
-    <title>Portaria n.º 508/2026/1 — Aprova a delimitação do perímetro de proteção das captações designadas por «Comporta/ PS1…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-508-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-508-2026-1/</guid>
-    <pubDate>Thu, 19 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Proprietários de terrenos na zona da Comporta passam a ter restrições severas sobre o que podem fazer nas áreas próximas das captações de água. Fica proibida qualquer nova instalação ou atividade nestas zonas, sendo obrigatório manter os terrenos limpos e vedados para evitar a poluição do abastecimento público.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/508-2026-1196568805</description>
-    <category>Agricultura e Pescas</category>
-    <category>Construção e Imobiliário</category>
-    <category>Alojamento Local e Turismo</category>
-    <category>Proteção de Águas</category>
-    <category>Restrições de Uso do Solo</category>
-    <category>Ambiente</category>
   </item>
 </channel>
 </rss>
