@@ -6,9 +6,38 @@
   <link>https://tessimago.github.io/leiemdia/setores/alojamento-local-e-turismo/</link>
   <description>AL, empreendimentos turísticos, animação turística, Turismo de Portugal.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Thu, 10 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/alojamento-local-e-turismo.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Resolução da Assembleia da República n.º 303/2026 — Recomenda ao Governo a adoção das medidas necessárias à qualificação e atribuição de um…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-303-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-303-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Esta resolução propõe a criação de um posto de controlo de fronteira marítima na ilha das Flores, que poderá funcionar apenas em épocas de maior movimento. O objetivo é facilitar o controlo de embarcações através de um sistema de aviso prévio, sem necessidade de uma estrutura permanente.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/303-2026-1203684949</description>
+    <category>Transportes e Logística</category>
+    <category>Alojamento Local e Turismo</category>
+    <category>Fronteiras Marítimas</category>
+    <category>Controlo de Embarcações</category>
+    <category>Açores</category>
+  </item>
+  <item>
+    <title>Aviso (extrato) n.º 30484/2026/2 — Município de Ourém Aprovação da delimitação das áreas de reabilitação urbana (ARU) das…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-30484-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-extrato-30484-2026-2/</guid>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Município de Ourém abriu a discussão pública sobre as novas áreas de reabilitação urbana em quatro vilas específicas. Isto significa que proprietários e investidores nestas zonas poderão beneficiar de benefícios fiscais e regras de construção diferenciadas.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/239000000/0030000300.pdf</description>
+    <category>Construção e Imobiliário</category>
+    <category>Alojamento Local e Turismo</category>
+    <category>Reabilitação Urbana</category>
+    <category>ARU</category>
+    <category>Benefícios Fiscais</category>
+    <category>Ourém</category>
+  </item>
   <item>
     <title>Aviso n.º 30347/2026/2 — Município da Maia Discussão pública da proposta da Carta Municipal de Habitação do…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/aviso-30347-2026-2/</link>
@@ -163,34 +192,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0034500
     <category>Reabilitação Urbana</category>
     <category>Licenciamento</category>
     <category>Proença-a-Nova</category>
-  </item>
-  <item>
-    <title>Aviso n.º 28997/2026/2 — Município de Carrazeda de Ansiães Delimitação da área de reabilitação urbana (ARU) de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-28997-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-28997-2026-2/</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A delimitação desta área de reabilitação urbana permite que proprietários e investidores beneficiem de incentivos fiscais e regimes de licenciamento mais ágeis em Foz-Tua. Esta medida visa promover a recuperação do edificado e valorizar o património local.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/226000000/0034800348.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Alojamento Local e Turismo</category>
-    <category>Reabilitação Urbana</category>
-    <category>ARU</category>
-    <category>Benefícios Fiscais</category>
-    <category>Urbanismo</category>
-  </item>
-  <item>
-    <title>Edital n.º 1492/2026 — Município da Horta Consulta pública do projeto do Regulamento de Criação e Aplicação de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/edital-1492-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/edital-1492-2026/</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Município da Horta está a realizar uma consulta pública para decidir sobre a criação de uma nova taxa turística. Se aprovado, este regulamento poderá trazer novos custos e obrigações de cobrança para quem explora serviços de alojamento na região.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/226000000/0039800415.pdf</description>
-    <category>Alojamento Local e Turismo</category>
-    <category>Taxa Turística</category>
-    <category>Consulta Pública</category>
-    <category>Horta</category>
   </item>
 </channel>
 </rss>

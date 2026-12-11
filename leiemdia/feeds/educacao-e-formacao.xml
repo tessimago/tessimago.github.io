@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/educacao-e-formacao/</link>
   <description>Escolas, ensino superior, formação profissional, creches.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 30 Nov 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/educacao-e-formacao.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Resolução do Conselho de Ministros n.º 239/2026 — Autoriza a despesa e encargo plurianual com a 4.ª fase do programa «Cluster da Cooperação…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-239-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-239-2026/</guid>
+    <pubDate>Fri, 11 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Governo autorizou um investimento de mais de 9,5 milhões de euros para apoiar projetos de cooperação na Ilha de Moçambique entre 2026 e 2029. Esta verba será gerida pelo Camões, I. P. e poderá abrir oportunidades para parceiros portugueses em áreas como formação, património e urbanismo.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/239-2026-1203684955</description>
+    <category>Educação e Formação</category>
+    <category>Construção e Imobiliário</category>
+    <category>Cooperação Internacional</category>
+    <category>Orçamento Público</category>
+    <category>Investimento Externo</category>
+  </item>
   <item>
     <title>Despacho n.º 14614/2026 — Educação, Ciência e Inovação - Gabinete do Ministro da Educação, Ciência e Inovação…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/despacho-14614-2026/</link>
@@ -50,19 +64,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0006100
     <category>Educação</category>
     <category>Tecnologia</category>
     <category>Contratação Pública</category>
-  </item>
-  <item>
-    <title>Aviso n.º 28987/2026/2 — Município de Azambuja Consulta pública ― projeto de Regulamento da Creche Municipal.</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-28987-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-28987-2026-2/</guid>
-    <pubDate>Fri, 20 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Município de Azambuja abriu um período de consulta pública para que os interessados possam analisar e opinar sobre a proposta do novo regulamento da creche municipal. Este processo permite que a comunidade e potenciais utilizadores participem na definição das regras de funcionamento deste serviço público.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/226000000/0032800328.pdf</description>
-    <category>Educação e Formação</category>
-    <category>Consulta Pública</category>
-    <category>Creche Municipal</category>
-    <category>Regulamento</category>
   </item>
 </channel>
 </rss>
