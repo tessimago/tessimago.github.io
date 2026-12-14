@@ -6,9 +6,47 @@
   <link>https://tessimago.github.io/leiemdia/setores/educacao-e-formacao/</link>
   <description>Escolas, ensino superior, formação profissional, creches.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/educacao-e-formacao.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Despacho n.º 15019/2026 — Educação, Ciência e Inovação - Gabinete do Ministro da Educação, Ciência e Inovação…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/despacho-15019-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-15019-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Governo vai disponibilizar verbas para que as escolas públicas de educação pré-escolar possam comprar material didático. Este apoio financeiro destina-se especificamente ao ano letivo de 2026-2027.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/240000000/0009900099.pdf</description>
+    <category>Educação e Formação</category>
+    <category>Educação Pré-escolar</category>
+    <category>Apoio Financeiro</category>
+    <category>Material Didático</category>
+  </item>
+  <item>
+    <title>Despacho n.º 15020/2026 — Educação, Ciência e Inovação - Gabinete do Secretário de Estado Adjunto e da Educação…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/despacho-15020-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-15020-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O calendário para a adoção de novos manuais escolares e os processos de avaliação que os antecedem foram suspensos para o ano letivo de 2027/2028. Esta medida interrompe o planeamento previsto anteriormente para a introdução de materiais didáticos nas escolas.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/240000000/0010000101.pdf</description>
+    <category>Educação e Formação</category>
+    <category>Manuais Escolares</category>
+    <category>Calendário Escolar</category>
+  </item>
+  <item>
+    <title>Regulamento n.º 1679/2026 — Município de Chaves Aprova o projeto de alteração ao Regulamento de Apoio a Iniciativas…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/regulamento-1679-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/regulamento-1679-2026/</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Município de Chaves vai alterar as regras para conceder apoios financeiros a projetos locais. Esta mudança afeta entidades que organizam atividades educativas, desportivas, culturais e sociais no concelho.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/240000000/0038800398.pdf</description>
+    <category>Educação e Formação</category>
+    <category>Apoios Municipais</category>
+    <category>Subvenções</category>
+    <category>Chaves</category>
+  </item>
   <item>
     <title>Resolução do Conselho de Ministros n.º 239/2026 — Autoriza a despesa e encargo plurianual com a 4.ª fase do programa «Cluster da Cooperação…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-239-2026/</link>
@@ -50,20 +88,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-mini
     <category>Educação Pré-escolar</category>
     <category>Apoios Financeiros</category>
     <category>Ensino Particular</category>
-  </item>
-  <item>
-    <title>Portaria n.º 478/2026/2 — Finanças e Educação, Ciência e Inovação - Gabinete do Ministro da Educação, Ciência e…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-478-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-478-2026-2/</guid>
-    <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
-    <description>A Agência para a Gestão do Sistema Educativo passa a ter autorização para contratar serviços de manutenção e suporte de redes informáticas nas escolas. Esta medida visa garantir o funcionamento dos equipamentos de rede local em ambiente escolar.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0006100062.pdf</description>
-    <category>Tecnologia e Dados</category>
-    <category>Educação e Formação</category>
-    <category>Educação</category>
-    <category>Tecnologia</category>
-    <category>Contratação Pública</category>
   </item>
 </channel>
 </rss>

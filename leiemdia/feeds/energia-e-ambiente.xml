@@ -6,9 +6,24 @@
   <link>https://tessimago.github.io/leiemdia/setores/energia-e-ambiente/</link>
   <description>Eletricidade, gás, renováveis, resíduos, licenciamento ambiental.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/energia-e-ambiente.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Aviso n.º 30599/2026/2 — Município de Sátão Tarifário dos serviços de abastecimento público de água, de saneamento…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30599-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30599-2026-2/</guid>
+    <pubDate>Mon, 14 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Município de Sátão definiu as novas tarifas para os serviços de água, saneamento e resíduos sólidos que serão aplicadas durante o ano de 2027. Esta atualização altera os custos operacionais para todos os utilizadores e empresas situados neste concelho.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/240000000/0042100423.pdf</description>
+    <category>Energia e Ambiente</category>
+    <category>Comércio e Serviços</category>
+    <category>Tarifas de Água</category>
+    <category>Saneamento</category>
+    <category>Resíduos Sólidos</category>
+    <category>Sátão</category>
+  </item>
   <item>
     <title>Resolução da Assembleia da República n.º 302/2026 — Recomenda ao Governo a realização de um levantamento dos terminais rodoviários existentes…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-302-2026/</link>
@@ -419,20 +434,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/228000000/0044300
     <category>Resíduos Urbanos</category>
     <category>Gestão de Lixo</category>
     <category>Regulamento Municipal</category>
-  </item>
-  <item>
-    <title>Despacho n.º 14265/2026 — Economia e Coesão Territorial - Comissão de Coordenação e Desenvolvimento Regional do…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/despacho-14265-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-14265-2026/</guid>
-    <pubDate>Mon, 23 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Este despacho trata da retificação de erros materiais em áreas protegidas no município de Aveiro. Na prática, altera a delimitação da Reserva Ecológica Nacional (REN) para garantir que os registos territoriais estejam corretos.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/227000000/0007000071.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Energia e Ambiente</category>
-    <category>REN</category>
-    <category>Ordenamento do Território</category>
-    <category>Aveiro</category>
   </item>
 </channel>
 </rss>
