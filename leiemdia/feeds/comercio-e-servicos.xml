@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/comercio-e-servicos/</link>
   <description>Retalho, consumo, práticas comerciais, horários, saldos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/comercio-e-servicos.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Anúncio n.º 346/2026 — DOCAPESCA - Portos e Lotas, SA Atribuição da utilização privativa de uma parcela do…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/anuncio-346-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/anuncio-346-2026/</guid>
+    <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este anúncio trata da atribuição do uso de um espaço público no Porto de Pesca de Lagos para a ocupação de dois armazéns por comerciantes. Trata-se de uma alteração na utilização de uma parcela do domínio marítimo para fins comerciais específicos.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/241000000/0022400224.pdf</description>
+    <category>Agricultura e Pescas</category>
+    <category>Comércio e Serviços</category>
+    <category>Domínio Público Marítimo</category>
+    <category>Porto de Pesca</category>
+    <category>Licenciamento</category>
+  </item>
   <item>
     <title>Resolução da Assembleia da República n.º 306/2026 — Recomenda ao Governo que promova o teletrabalho para reduzir os encargos com combustíveis.</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-306-2026/</link>
@@ -382,21 +396,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/230000000/0049900
     <category>Areeiro em Férias</category>
     <category>Espaço Público</category>
     <category>Regulamento Local</category>
-  </item>
-  <item>
-    <title>Regulamento n.º 1594/2026 — Município da Trofa Projeto de Regulamento de Serviço de Gestão de Resíduos Urbanos.</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/regulamento-1594-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/regulamento-1594-2026/</guid>
-    <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Este regulamento define as novas regras para a recolha e tratamento de lixo no Município da Trofa. As empresas locais terão de se adaptar às novas normas de gestão de resíduos urbanos estabelecidas pela autarquia.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/228000000/0044300492.pdf</description>
-    <category>Energia e Ambiente</category>
-    <category>Comércio e Serviços</category>
-    <category>Restauração e Alimentar</category>
-    <category>Resíduos Urbanos</category>
-    <category>Gestão de Lixo</category>
-    <category>Regulamento Municipal</category>
   </item>
 </channel>
 </rss>

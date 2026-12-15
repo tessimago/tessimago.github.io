@@ -6,9 +6,23 @@
   <link>https://tessimago.github.io/leiemdia/setores/transportes-e-logistica/</link>
   <description>Transporte rodoviário, TVDE, mercadorias, IMT, portos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/transportes-e-logistica.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Portaria n.º 502/2026/2 — Presidência do Conselho de Ministros e Finanças - Gabinete do Secretário de Estado…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-502-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-502-2026-2/</guid>
+    <pubDate>Tue, 15 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Esta medida permite a reorganização do orçamento da Infraestruturas de Portugal para garantir que as obras na Linha de Cascais avancem sem interrupções. Na prática, isto facilita o pagamento e a execução de contratos de empreitadas e compras de bens e serviços necessários ao projeto.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/241000000/0007400077.pdf</description>
+    <category>Transportes e Logística</category>
+    <category>Construção e Imobiliário</category>
+    <category>Infraestruturas de Portugal</category>
+    <category>Linha de Cascais</category>
+    <category>Orçamento</category>
+  </item>
   <item>
     <title>Portaria n.º 500/2026/2 — Finanças e Saúde - Gabinete do Secretário de Estado Adjunto e do Orçamento e Gabinete do…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-500-2026-2/</link>
@@ -367,33 +381,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/216-2026-11
     <category>Infraestruturas Ferroviárias</category>
     <category>Logística</category>
     <category>Gestão de Terminais</category>
-  </item>
-  <item>
-    <title>Portaria n.º 530/2026/1 — Procede à sétima alteração à Portaria n.º 77-B/2014, de 1 de abril, que fixa o valor das…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-530-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-530-2026-1/</guid>
-    <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O valor da taxa de segurança nos aeroportos geridos pela ANA passa a ser de 1,99 € por cada passageiro que embarque. Esta alteração aplica-se aos aeroportos integrados na rede ANA, independentemente do destino do voo.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/530-2026-1197651190</description>
-    <category>Transportes e Logística</category>
-    <category>Taxas Aeroportuárias</category>
-    <category>Aviação Civil</category>
-    <category>Custos de Viagem</category>
-  </item>
-  <item>
-    <title>Despacho n.º 14343/2026 — Presidência do Conselho de Ministros - Gabinete do Secretário de Estado das…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/despacho-14343-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-14343-2026/</guid>
-    <pubDate>Tue, 24 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Governo autorizou a expropriação urgente de terrenos e imóveis para obras de reabilitação no IC 8. Proprietários de bens situados nesta zona da autoestrada poderão ser obrigados a ceder os seus imóveis para permitir as obras.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/228000000/0002200026.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Transportes e Logística</category>
-    <category>Expropriações</category>
-    <category>Infraestruturas</category>
-    <category>IC 8</category>
   </item>
 </channel>
 </rss>
