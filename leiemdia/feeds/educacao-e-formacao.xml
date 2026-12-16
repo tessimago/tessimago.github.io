@@ -6,9 +6,22 @@
   <link>https://tessimago.github.io/leiemdia/setores/educacao-e-formacao/</link>
   <description>Escolas, ensino superior, formação profissional, creches.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 16 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/educacao-e-formacao.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Despacho n.º 15137/2026 — Educação, Ciência e Inovação - Instituto para o Ensino Superior, IP Fixa o prazo em que…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/despacho-15137-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-15137-2026/</guid>
+    <pubDate>Wed, 16 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As instituições que pretendem lançar novos cursos técnicos superiores profissionais devem submeter os seus pedidos de registo dentro do prazo estabelecido. Esta medida visa garantir a organização e o funcionamento dos cursos para o ano letivo de 2027-2028.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/242000000/0007400074.pdf</description>
+    <category>Educação e Formação</category>
+    <category>Ensino Superior</category>
+    <category>Cursos Técnicos</category>
+    <category>Registo de Cursos</category>
+  </item>
   <item>
     <title>Despacho n.º 15019/2026 — Educação, Ciência e Inovação - Gabinete do Ministro da Educação, Ciência e Inovação…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/despacho-15019-2026/</link>
@@ -74,20 +87,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/232000000/0015000
     <category>Mecenato</category>
     <category>Benefícios Fiscais</category>
     <category>Educação</category>
-  </item>
-  <item>
-    <title>Resolução do Conselho de Ministros n.º 228/2026 — Altera a Resolução do Conselho de Ministros n.º 68/2025, de 19 de março, que autoriza a…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-228-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-228-2026/</guid>
-    <pubDate>Wed, 25 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Os estabelecimentos particulares, cooperativos e sociais agora podem beneficiar de um incentivo de 15.000 € para a abertura de novas salas todos os anos até ao ano letivo 2027/2028. Além disso, as autarquias têm garantido o apoio para o aluguer de soluções temporárias como monoblocos até 2028.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/228-2026-1197651243</description>
-    <category>Educação e Formação</category>
-    <category>Setor Público e Autarquias</category>
-    <category>Educação Pré-escolar</category>
-    <category>Apoios Financeiros</category>
-    <category>Ensino Particular</category>
   </item>
 </channel>
 </rss>
