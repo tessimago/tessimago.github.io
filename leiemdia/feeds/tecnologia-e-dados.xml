@@ -6,9 +6,38 @@
   <link>https://tessimago.github.io/leiemdia/setores/tecnologia-e-dados/</link>
   <description>Digital, RGPD/dados pessoais, cibersegurança, telecomunicações, IA.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 11 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 17 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/tecnologia-e-dados.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Resolução do Conselho de Ministros n.º 241/2026 — Aprova a 10.ª geração do «Programa Escolhas».</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-241-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-241-2026/</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <description>O Governo renovou o Programa Escolhas para os próximos três anos, focando-se na inclusão social de jovens em situação de vulnerabilidade. Esta nova fase reforça a formação profissional, as competências digitais e a ligação entre os jovens e o tecido económico local.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/241-2026-1205281663</description>
+    <category>Educação e Formação</category>
+    <category>Trabalho e Segurança Social</category>
+    <category>Tecnologia e Dados</category>
+    <category>Inclusão Social</category>
+    <category>Empregabilidade Jovem</category>
+    <category>Formação Profissional</category>
+  </item>
+  <item>
+    <title>Portaria n.º 507/2026/2 — Finanças e Saúde - Gabinete do Secretário de Estado Adjunto e do Orçamento e Gabinete do…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-507-2026-2/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-507-2026-2/</guid>
+    <pubDate>Thu, 17 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Esta medida autoriza a continuidade do investimento público para garantir a manutenção e atualização do sistema informático hospitalar SONHO V1. Na prática, assegura que os serviços de informática e suporte tecnológico continuam a funcionar nos hospitais públicos.
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/243000000/0003300033.pdf</description>
+    <category>Tecnologia e Dados</category>
+    <category>Saúde e Farmácias</category>
+    <category>Software Hospitalar</category>
+    <category>Contratação Pública</category>
+    <category>Manutenção de Sistemas</category>
+  </item>
   <item>
     <title>Resolução da Assembleia da República n.º 304/2026 — Recomenda ao Governo o reforço da segurança e proteção dos utilizadores nos transportes…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-304-2026/</link>
@@ -52,21 +81,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-mini
     <category>Energia Elétrica</category>
     <category>Soberania Digital</category>
     <category>Infraestruturas</category>
-  </item>
-  <item>
-    <title>Decreto-Lei n.º 219/2026 — Cria o Programa Arquivos Digitais dos Órgãos de Comunicação Social, gerido pela…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-219-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-lei-219-2026/</guid>
-    <pubDate>Thu, 26 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Órgãos de comunicação social privados podem agora candidatar-se a apoios para digitalizar os seus arquivos ou receber verbas por disponibilizarem conteúdos para a inteligência artificial AMÁLIA. O diploma também reforça o apoio financeiro às rádios que sofreram danos devido à tempestade Kristin.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/219-2026-1200665674</description>
-    <category>Tecnologia e Dados</category>
-    <category>Comércio e Serviços</category>
-    <category>Digitalização</category>
-    <category>Inteligência Artificial</category>
-    <category>Apoios à Cultura</category>
-    <category>Comunicação Social</category>
   </item>
 </channel>
 </rss>
