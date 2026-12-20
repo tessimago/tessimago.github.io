@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://tessimago.github.io/leiemdia/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/dia/2025-12-16/</loc>
@@ -26817,111 +26817,419 @@
     <lastmod>2026-12-17</lastmod>
   </url>
   <url>
+    <loc>https://tessimago.github.io/leiemdia/dia/2026-12-18/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/lei-71-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-307-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-308-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-309-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-da-assembleia-da-republica-310-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/decreto-lei-232-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/decreto-lei-233-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/decreto-lei-234-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-244-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-245-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/portaria-579-2026-1/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/decreto-lei-234-a-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/portaria-579-a-2026-1/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/lei-71-a-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/resolucao-do-conselho-de-ministros-245-a-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/lei-71-b-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/portaria-510-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1443-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/despacho-15214-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31053-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31057-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31058-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31059-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31060-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31061-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31062-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/despacho-15216-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/despacho-15218-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1444-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1445-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1446-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1447-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1448-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/acordao-extrato-947-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31070-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31071-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31073-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31077-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31078-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/declaracao-de-retificacao-1072-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31082-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31088-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31089-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/edital-1602-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31091-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31092-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31093-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31094-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31095-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31096-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/regulamento-1704-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31098-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31101-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/deliberacao-1450-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31107-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-31108-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31113-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31114-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-31116-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31120-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31124-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31125-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/edital-1604-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31126-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/declaracao-de-retificacao-1073-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31132-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31133-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31135-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31136-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31138-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31143-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31145-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/regulamento-1710-2026/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31146-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-31150-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
+    <loc>https://tessimago.github.io/leiemdia/diploma/aviso-extrato-31164-2026-2/</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://tessimago.github.io/leiemdia/setores/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/fiscal-e-contabilidade/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/trabalho-e-seguranca-social/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/restauracao-e-alimentar/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/construcao-e-imobiliario/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/alojamento-local-e-turismo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/agricultura-e-pescas/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/transportes-e-logistica/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/saude-e-farmacias/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/comercio-e-servicos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/energia-e-ambiente/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/tecnologia-e-dados/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/justica-e-registos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/setor-publico-e-autarquias/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/educacao-e-formacao/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/setores/financeiro-e-seguros/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/prazos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/concursos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/arquivo/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/empregos/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/pesquisa/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/tags/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/radar/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/glossario/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/sobre/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/legal/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://tessimago.github.io/leiemdia/pro/</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
 </urlset>
