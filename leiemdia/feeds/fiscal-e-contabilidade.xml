@@ -6,9 +6,38 @@
   <link>https://tessimago.github.io/leiemdia/setores/fiscal-e-contabilidade/</link>
   <description>Impostos, obrigações declarativas, faturação, benefícios fiscais.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Mon, 14 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/fiscal-e-contabilidade.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Acórdão do Supremo Tribunal Administrativo n.º 24/2026 — Uniformiza a Jurisprudência nos seguintes termos: Perante atos tributários de liquidação…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/acordao-do-supremo-tribunal-administrativo-24-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/acordao-do-supremo-tribunal-administrativo-24-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As empresas que sofrem retenções na fonte de IRC por erro da Autoridade Tributária não podem usar a desculpa de erro dos serviços para pedir a revisão de impostos pagos quando o problema decorre de violação do Direito Europeu. Isto significa que, se houver uma falha nas regras da União Europeia, o prazo para reclamar é mais curto e não pode ser alargado por alegada culpa da administração.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/24-2026-1206654085</description>
+    <category>Fiscal e Contabilidade</category>
+    <category>Financeiro e Seguros</category>
+    <category>IRC</category>
+    <category>Retenção na Fonte</category>
+    <category>Direito da União Europeia</category>
+    <category>Revisão de Atos Tributários</category>
+  </item>
+  <item>
+    <title>Acórdão do Supremo Tribunal Administrativo n.º 25/2026 — Uniformiza a Jurisprudência nos seguintes termos: Em caso de anulação de retenções na…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/acordao-do-supremo-tribunal-administrativo-25-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/acordao-do-supremo-tribunal-administrativo-25-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Este acórdão esclarece que as empresas têm direito a receber juros de mora mais cedo, contando desde o momento em que a Autoridade Tributária não responde à reclamação no prazo legal (indeferimento tácito). Isto significa que o cálculo da indemnização por retenções na fonte indevidas é mais favorável ao contribuinte do que se contasse apenas a partir da decisão final.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribunal-administrativo/25-2026-1206654086</description>
+    <category>Fiscal e Contabilidade</category>
+    <category>IRC</category>
+    <category>Retenção na Fonte</category>
+    <category>Juros de Mora</category>
+    <category>Litigância Fiscal</category>
+  </item>
   <item>
     <title>Acórdão do Supremo Tribunal Administrativo n.º 23/2026 — Uniformiza a Jurisprudência nos seguintes termos: A derrama estadual, a que alude o…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/acordao-do-supremo-tribunal-administrativo-23-2026/</link>
@@ -63,34 +92,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/acordao-supremo-tribuna
     <category>IRS</category>
     <category>Retenção na Fonte</category>
     <category>Responsabilidade Fiscal</category>
-  </item>
-  <item>
-    <title>Despacho n.º 14614/2026 — Educação, Ciência e Inovação - Gabinete do Ministro da Educação, Ciência e Inovação…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/despacho-14614-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/despacho-14614-2026/</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-    <description>Este despacho reconhece que as atividades da COFAC e da Universidade Lusófona têm interesse educacional. Na prática, isto permite que doações feitas a estas entidades possam ser aproveitadas no regime de mecenato educacional para benefícios fiscais.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/232000000/0015000151.pdf</description>
-    <category>Educação e Formação</category>
-    <category>Fiscal e Contabilidade</category>
-    <category>Mecenato</category>
-    <category>Benefícios Fiscais</category>
-    <category>Educação</category>
-  </item>
-  <item>
-    <title>Acórdão (extrato) n.º 892/2026 — Tribunal Constitucional Julga inconstitucional a norma contida na alínea j) do n.º 1 do…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/acordao-extrato-892-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/acordao-extrato-892-2026/</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-    <description>O Tribunal Constitucional decidiu que a aplicação do IVA sobre serviços não relacionados com a construção de edifícios é inconstitucional. Na prática, isto significa que certas aquisições de serviços que antes eram tributadas podem deixar de estar sujeitas ao imposto.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/11/232000000/0020500205.pdf</description>
-    <category>Fiscal e Contabilidade</category>
-    <category>Construção e Imobiliário</category>
-    <category>IVA</category>
-    <category>Tribunal Constitucional</category>
-    <category>Fiscalidade</category>
   </item>
 </channel>
 </rss>

@@ -6,9 +6,24 @@
   <link>https://tessimago.github.io/leiemdia/setores/agricultura-e-pescas/</link>
   <description>Apoios IFAP/PEPAC, regadio, vinha, pescas e aquicultura.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Fri, 18 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 21 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/agricultura-e-pescas.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Decreto-Lei n.º 235/2026 — Altera o Decreto-Lei n.º 202/2004, de 18 de agosto, que estabelece o regime jurídico da…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-235-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-lei-235-2026/</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As novas regras alteram a gestão da caça, proibindo o uso do pau e introduzindo novos padrões de segurança e proteção ambiental. Proprietários de zonas de caça devem agora cumprir novas exigências de área mínima e vestuário de alta visibilidade.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/235-2026-1206654078</description>
+    <category>Agricultura e Pescas</category>
+    <category>Energia e Ambiente</category>
+    <category>Alojamento Local e Turismo</category>
+    <category>Atividade Cinegética</category>
+    <category>Gestão de Recursos Naturais</category>
+    <category>Segurança na Caça</category>
+  </item>
   <item>
     <title>Decreto-Lei n.º 233/2026 — No uso da autorização legislativa concedida pela Lei n.º 49/2026, de 17 de agosto, cria o…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-233-2026/</link>
@@ -397,34 +412,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/561-2026-12015
     <category>Contrato Coletivo de Trabalho</category>
     <category>Salários</category>
     <category>Produtos Químicos</category>
-  </item>
-  <item>
-    <title>Portaria n.º 541/2026/1 — Portaria de extensão do acordo coletivo entre a Cooperativa Agro-Pecuária da Beira…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-541-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-541-2026-1/</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-    <description>As regras deste acordo coletivo passam a aplicar-se a todas as cooperativas agrícolas do país que não eram anteriormente abrangidas. Isto significa que os trabalhadores destas cooperativas poderão ter atualizações salariais e novas condições de trabalho aplicadas.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/541-2026-1201131444</description>
-    <category>Agricultura e Pescas</category>
-    <category>Acordo Coletivo</category>
-    <category>Cooperativas Agrícolas</category>
-    <category>Salários</category>
-  </item>
-  <item>
-    <title>Portaria n.º 545/2026/1 — Portaria de extensão do contrato coletivo entre a ANEFA ― Associação Nacional de Empresas…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-545-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-545-2026-1/</guid>
-    <pubDate>Mon, 30 Nov 2026 10:00:00 +0000</pubDate>
-    <description>As regras deste contrato coletivo passam a aplicar-se obrigatoriamente a todas as empresas dos setores florestal, agrícola e ambiental, mesmo que não estejam associadas à ANEFA. Esta extensão visa uniformizar os salários e as condições de trabalho para todos os trabalhadores destas áreas no continente.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/545-2026-1201131448</description>
-    <category>Agricultura e Pescas</category>
-    <category>Energia e Ambiente</category>
-    <category>Contrato Coletivo de Trabalho</category>
-    <category>Salários</category>
-    <category>Setor Florestal</category>
-    <category>Extensão de Convenção</category>
   </item>
 </channel>
 </rss>
