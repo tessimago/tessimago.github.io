@@ -6,9 +6,69 @@
   <link>https://tessimago.github.io/leiemdia/setores/financeiro-e-seguros/</link>
   <description>Banca, crédito, seguros, mercado de capitais, branqueamento.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 22 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 24 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/financeiro-e-seguros.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Portaria n.º 584/2026/1 — Regula a estrutura e conteúdo do ficheiro a utilizar para efeitos do cumprimento da…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-584-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-584-2026-1/</guid>
+    <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As instituições financeiras devem agora utilizar um novo formato de ficheiro XML para comunicar à Autoridade Tributária informações sobre contas detidas por residentes no estrangeiro. Esta atualização inclui novos dados sobre criptoativos e moedas eletrónicas, exigindo uma adaptação técnica dos sistemas de reporte.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/584-2026-1207375910</description>
+    <category>Financeiro e Seguros</category>
+    <category>CRS</category>
+    <category>Criptoativos</category>
+    <category>Transparência Fiscal</category>
+    <category>Reporte XML</category>
+  </item>
+  <item>
+    <title>Portaria n.º 585/2026/1 — Define a estrutura e conteúdo do ficheiro a utilizar para cumprimento das obrigações de…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-585-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-585-2026-1/</guid>
+    <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As plataformas e prestadores de serviços de criptoativos devem agora enviar um ficheiro digital específico para as Finanças com os dados das operações realizadas. Esta obrigação exige que as empresas preparem relatórios detalhados sobre os seus clientes e transações para garantir a transparência fiscal.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/585-2026-1207375911</description>
+    <category>Tecnologia e Dados</category>
+    <category>Fiscal e Contabilidade</category>
+    <category>Financeiro e Seguros</category>
+    <category>Criptoativos</category>
+    <category>Obrigações Declarativas</category>
+    <category>Fiscalidade Internacional</category>
+  </item>
+  <item>
+    <title>Portaria n.º 587/2026/1 — Aprova os modelos oficiais de registo de operadores de criptoativos e das declarações…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-587-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-587-2026-1/</guid>
+    <pubDate>Thu, 24 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Os prestadores de serviços de criptoativos que operam em Portugal passam a ter novos modelos de registo e declaração obrigatórios perante a Autoridade Tributária. Esta medida visa facilitar o controlo fiscal e a troca automática de informações sobre transações com criptomoedas entre países.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/587-2026-1207375913</description>
+    <category>Fiscal e Contabilidade</category>
+    <category>Tecnologia e Dados</category>
+    <category>Financeiro e Seguros</category>
+    <category>Criptoativos</category>
+    <category>Fiscalidade</category>
+    <category>Autoridade Tributária</category>
+    <category>Reporte de Informações</category>
+  </item>
+  <item>
+    <title>Portaria n.º 582/2026/1 — Estabelece a lista das jurisdições participantes prevista no n.º 6 do artigo 2.º do…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-582-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-582-2026-1/</guid>
+    <pubDate>Wed, 23 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Esta norma atualiza a lista de países com os quais Portugal troca automaticamente informações sobre contas financeiras para fins fiscais. Na prática, as autoridades portuguesas passam a ter acesso a dados bancários em jurisdições que agora integram a rede ativa da OCDE.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/582-2026-1207368193</description>
+    <category>Financeiro e Seguros</category>
+    <category>Fiscal e Contabilidade</category>
+    <category>Troca de Informações</category>
+    <category>Fiscalidade Internacional</category>
+    <category>OCDE</category>
+    <category>Contas Financeiras</category>
+  </item>
   <item>
     <title>Portaria n.º 581/2026/1 — Procede à fixação do valor médio de construção a vigorar no ano de 2027.</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-581-2026-1/</link>
@@ -111,19 +171,6 @@ Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/222-2026-12
     <category>Venda Judicial</category>
     <category>Processo Executivo</category>
     <category>Insolvência</category>
-  </item>
-  <item>
-    <title>Portaria n.º 556/2026/1 — Portaria de extensão das alterações do contrato coletivo entre a APROSE ― Associação…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/portaria-556-2026-1/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-556-2026-1/</guid>
-    <pubDate>Wed, 02 Dec 2026 10:00:00 +0000</pubDate>
-    <description>As novas regras do contrato coletivo passam a ser obrigatórias para todos os agentes, corretores e mediadores de seguros em Portugal continental, mesmo que as empresas não estejam associadas à APROSE. Esta extensão visa uniformizar as condições de trabalho e pode implicar um aumento salarial para quem ganha abaixo dos valores previstos.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/556-2026-1201533103</description>
-    <category>Financeiro e Seguros</category>
-    <category>Seguros</category>
-    <category>Contrato Coletivo</category>
-    <category>Salários</category>
   </item>
 </channel>
 </rss>
