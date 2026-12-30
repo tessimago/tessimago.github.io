@@ -6,9 +6,40 @@
   <link>https://tessimago.github.io/leiemdia/setores/comercio-e-servicos/</link>
   <description>Retalho, consumo, práticas comerciais, horários, saldos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/comercio-e-servicos.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Portaria n.º 609/2026/1 — Procede à classificação dos resíduos hospitalares e outros com potencial risco biológico…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/portaria-609-2026-1/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/portaria-609-2026-1/</guid>
+    <pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+    <description>Esta norma altera a forma como os resíduos hospitalares e outros com risco biológico são classificados e geridos, alinhando-os com as normas europeias. Empresas que realizam procedimentos como tatuagens, piercings ou atividades médico-legais devem agora seguir novas regras de tratamento e codificação.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/portaria/609-2026-1208256876</description>
+    <category>Saúde e Farmácias</category>
+    <category>Comércio e Serviços</category>
+    <category>Energia e Ambiente</category>
+    <category>Gestão de Resíduos</category>
+    <category>Risco Biológico</category>
+    <category>Saúde Pública</category>
+  </item>
+  <item>
+    <title>Decreto Regulamentar Regional n.º 24/2026/A — Terceira alteração ao Decreto Regulamentar Regional n.º 22/2023/A, de 1 de agosto.</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-24-2026-a/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-24-2026-a/</guid>
+    <pubDate>Wed, 30 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As empresas com projetos apoiados pelo Programa Açores 2030 já não precisam de autorização prévia para dar garantias bancárias sobre os bens financiados, desde que comprovem o uso do crédito no projeto. Além disso, o valor mínimo de investimento para apoios à inovação e produtos florestais foi atualizado para 2 milhões de euros.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/24-2026-1208256881</description>
+    <category>Agricultura e Pescas</category>
+    <category>Comércio e Serviços</category>
+    <category>Energia e Ambiente</category>
+    <category>Açores 2030</category>
+    <category>Incentivos ao Investimento</category>
+    <category>Financiamento Bancário</category>
+    <category>Negócios Estruturantes</category>
+  </item>
   <item>
     <title>Portaria n.º 603/2026/1 — Aprova a delimitação dos perímetros de proteção das captações de águas subterrâneas…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-603-2026-1/</link>
@@ -336,35 +367,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/238000000/0025300
     <category>Restauração</category>
     <category>Consulta Pública</category>
     <category>Penamacor</category>
-  </item>
-  <item>
-    <title>Aviso n.º 30207/2026/2 — Município de Arcos de Valdevez Abertura de discussão pública relativa à 1.ª alteração do…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30207-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30207-2026-2/</guid>
-    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
-    <description>O Município de Arcos de Valdevez abriu uma consulta pública para discutir as alterações ao projeto de loteamento do Parque Empresarial de Alto da Prova ― Paçô. Esta fase permite que empresas e interessados apresentem comentários sobre o novo plano de expansão industrial e comercial desta zona.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/237000000/0034700347.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Comércio e Serviços</category>
-    <category>Loteamento</category>
-    <category>Parque Empresarial</category>
-    <category>Discussão Pública</category>
-  </item>
-  <item>
-    <title>Edital n.º 1559/2026 — Município de Lagoa (Algarve) Aprova o Tarifário do Serviço de Gestão de Resíduos Urbanos.</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/edital-1559-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/edital-1559-2026/</guid>
-    <pubDate>Wed, 09 Dec 2026 10:00:00 +0000</pubDate>
-    <description>O Município de Lagoa definiu os novos preços a pagar pelo serviço de recolha e tratamento de lixo. Esta alteração impacta diretamente os custos operacionais das empresas e estabelecimentos situados neste concelho.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/237000000/0037300374.pdf</description>
-    <category>Energia e Ambiente</category>
-    <category>Comércio e Serviços</category>
-    <category>Restauração e Alimentar</category>
-    <category>Resíduos Urbanos</category>
-    <category>Taxas Municipais</category>
-    <category>Lagoa</category>
   </item>
 </channel>
 </rss>
