@@ -6,9 +6,38 @@
   <link>https://tessimago.github.io/leiemdia/setores/financeiro-e-seguros/</link>
   <description>Banca, crédito, seguros, mercado de capitais, branqueamento.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Wed, 30 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/financeiro-e-seguros.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Decreto Regulamentar Regional n.º 26/2026/A — Terceira alteração ao Decreto Regulamentar Regional n.º 20/2023/A, de 1 de agosto.</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-26-2026-a/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-26-2026-a/</guid>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As empresas nos Aços que utilizam fundos do Programa Açores 2030 já não precisam de pedir autorização prévia para dar garantias bancárias sobre os bens financiados. Basta provar que o empréstimo serve para executar o projeto apoiado.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/26-2026-1208661809</description>
+    <category>Financeiro e Seguros</category>
+    <category>Comércio e Serviços</category>
+    <category>Açores 2030</category>
+    <category>Financiamento Bancário</category>
+    <category>Incentivos ao Investimento</category>
+  </item>
+  <item>
+    <title>Decreto Regulamentar Regional n.º 27/2026/A — Terceira alteração ao Decreto Regulamentar Regional n.º 21/2023/A, de 1 de agosto.</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-27-2026-a/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-regulamentar-regional-27-2026-a/</guid>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As empresas nos Aços que utilizam fundos do Programa Açores 2030 já não precisam de pedir autorização prévia para dar garantias bancárias sobre os bens financiados. Esta simplificação permite usar o equipamento ou imóvel como colateral para obter crédito destinado à execução do próprio projeto.
+
+Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/27-2026-1208661810</description>
+    <category>Financeiro e Seguros</category>
+    <category>Comércio e Serviços</category>
+    <category>Açores 2030</category>
+    <category>Financiamento Bancário</category>
+    <category>Simplificação Administrativa</category>
+    <category>Investimento Público</category>
+  </item>
   <item>
     <title>Portaria n.º 607/2026/1 — Aprova as novas instruções de preenchimento da declaração modelo 39 destinadas ao…</title>
     <link>https://tessimago.github.io/leiemdia/diploma/portaria-607-2026-1/</link>
@@ -155,21 +184,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/239000000/0004900
     <category>Crédito à Habitação</category>
     <category>Garantia do Estado</category>
     <category>Jovens</category>
-  </item>
-  <item>
-    <title>Decreto-Lei n.º 226-A/2026 — Prevê o cofinanciamento europeu do Sistema de Apoio à Reposição das Capacidades…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/decreto-lei-226-a-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/decreto-lei-226-a-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-    <description>Este diploma facilita o acesso a fundos europeus para empresas que precisam de recuperar capacidades produtivas, permitindo novas formas de financiamento através do Portugal 2030. Além disso, cria mecanismos para gerir dívidas de projetos do PRR que foram cancelados e reforça o apoio ao investimento em startups e empresas em crescimento.
-
-Diploma oficial: https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-a-2026-1203683810</description>
-    <category>Tecnologia e Dados</category>
-    <category>Financeiro e Seguros</category>
-    <category>Fundos Europeus</category>
-    <category>Portugal 2030</category>
-    <category>PRR</category>
-    <category>Financiamento Empresarial</category>
   </item>
 </channel>
 </rss>

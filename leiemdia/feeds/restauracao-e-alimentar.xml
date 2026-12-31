@@ -6,9 +6,24 @@
   <link>https://tessimago.github.io/leiemdia/setores/restauracao-e-alimentar/</link>
   <description>HORECA, segurança alimentar, ASAE, licenciamento de estabelecimentos.</description>
   <language>pt-PT</language>
-  <lastBuildDate>Tue, 29 Dec 2026 10:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 31 Dec 2026 10:00:00 +0000</lastBuildDate>
   <ttl>720</ttl>
   <atom:link href="https://tessimago.github.io/leiemdia/feeds/restauracao-e-alimentar.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>Regulamento (extrato) n.º 1774/2026 — Município de Vila Franca de Xira Atualiza os valores das taxas e preços estabelecidos no…</title>
+    <link>https://tessimago.github.io/leiemdia/diploma/regulamento-extrato-1774-2026/</link>
+    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/regulamento-extrato-1774-2026/</guid>
+    <pubDate>Thu, 31 Dec 2026 10:00:00 +0000</pubDate>
+    <description>As taxas e os preços municipais em Vila Franca de Xira vão sofrer um aumento para o ano de 2027. Esta atualização deve-se ao ajuste dos valores com base na inflação (índice de preços no consumidor).
+
+Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/252000000/0070500741.pdf</description>
+    <category>Comércio e Serviços</category>
+    <category>Construção e Imobiliário</category>
+    <category>Restauração e Alimentar</category>
+    <category>Taxas Municipais</category>
+    <category>Vila Franca de Xira</category>
+    <category>Atualização de Preços</category>
+  </item>
   <item>
     <title>Regulamento n.º 1755/2026 — Município de Faro Aprovação do Regulamento Geral de Taxas do Município de Faro.</title>
     <link>https://tessimago.github.io/leiemdia/diploma/regulamento-1755-2026/</link>
@@ -120,36 +135,6 @@ Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/240000000/0009000
     <category>ASAE</category>
     <category>Registo de Prestadores</category>
     <category>Conformidade</category>
-  </item>
-  <item>
-    <title>Regulamento (extrato) n.º 1662/2026 — Município de Arruda dos Vinhos Divulga a atualização da tabela de taxas municipais de…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/regulamento-extrato-1662-2026/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/regulamento-extrato-1662-2026/</guid>
-    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-    <description>As taxas municipais no concelho de Arruda dos Vinhos vão sofrer um aumento ou atualização nos seus valores. Esta alteração deve-se à aplicação do novo índice de inflação (IPC) sobre as tabelas em vigor.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/238000000/0017400175.pdf</description>
-    <category>Construção e Imobiliário</category>
-    <category>Comércio e Serviços</category>
-    <category>Restauração e Alimentar</category>
-    <category>Taxas Municipais</category>
-    <category>Atualização de Valores</category>
-    <category>IPC</category>
-  </item>
-  <item>
-    <title>Aviso n.º 30366/2026/2 — Município de Penamacor Consulta pública ― projeto de Regulamento de Apoio ao Comércio…</title>
-    <link>https://tessimago.github.io/leiemdia/diploma/aviso-30366-2026-2/</link>
-    <guid isPermaLink="true">https://tessimago.github.io/leiemdia/diploma/aviso-30366-2026-2/</guid>
-    <pubDate>Thu, 10 Dec 2026 10:00:00 +0000</pubDate>
-    <description>O Município de Penamacor abriu uma consulta pública para discutir as novas regras de apoio ao comércio tradicional e à restauração local. Este projeto de regulamento pretende definir novos incentivos e condições para estes negócios no concelho.
-
-Diploma oficial: https://files.diariodarepublica.pt/2s/2026/12/238000000/0025300253.pdf</description>
-    <category>Restauração e Alimentar</category>
-    <category>Comércio e Serviços</category>
-    <category>Comércio Tradicional</category>
-    <category>Restauração</category>
-    <category>Consulta Pública</category>
-    <category>Penamacor</category>
   </item>
 </channel>
 </rss>
